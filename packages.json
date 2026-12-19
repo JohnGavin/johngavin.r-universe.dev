@@ -1,7 +1,8 @@
 [
   {
         "package": "irishbuoys",
-        "url": "https://github.com/JohnGavin/irishbuoys"
+        "url": "https://github.com/JohnGavin/irishbuoys",
+        "branch": "*release"
   },
   {
         "package": "micromort",
